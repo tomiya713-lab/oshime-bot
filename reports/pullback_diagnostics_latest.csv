@@ -445,7 +445,7 @@
 9502.T,中部電,30,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | 押し目安値+5%外,4,False,False,False,True,True,False,True,True,False,True,2026-10-29,2720.5,2026-11-06,2293.5,2026-12-03,2575.5,2535.0,5.63,5.33,12.3,2488.12,2697.35,2732.17,False,False,
 9503.T,関西電,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | 押し目安値+5%外,5,False,False,True,True,True,False,True,True,False,True,2026-09-03,3053.0,2026-11-20,2510.0,2026-12-03,2761.5,2700.5,10.56,9.55,10.02,2656.2,2704.05,2674.03,False,False,
 9503.T,関西電,30,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | Return<3% | 押し目安値+5%外,4,False,False,True,True,False,False,True,True,False,True,2026-11-05,2795.0,2026-11-20,2510.0,2026-12-03,2761.5,2700.5,1.21,1.2,10.02,2656.2,2704.05,2674.03,False,False,
-9531.T,東ガス,60,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-03,7565.0,,,,,,,,,,,,,,
-9531.T,東ガス,30,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-03,7565.0,,,,,,,,,,,,,,
-9532.T,大阪ガス,60,False,,0,,データ不足,,0,False,False,False,False,False,False,False,False,False,True,,,,,,,,,,,,,,,,0.0
-9532.T,大阪ガス,30,False,,0,,データ不足,,0,False,False,False,False,False,False,False,False,False,True,,,,,,,,,,,,,,,,0.0
+9531.T,東ガス,60,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-03,7552.0,,,,,,,,,,,,,,
+9531.T,東ガス,30,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-03,7552.0,,,,,,,,,,,,,,
+9532.T,大阪ガス,60,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-03,6364.0,,,,,,,,,,,,,,
+9532.T,大阪ガス,30,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-03,6364.0,,,,,,,,,,,,,,
