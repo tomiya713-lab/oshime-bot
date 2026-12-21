@@ -377,8 +377,8 @@
 6367.T,ダイキン,30,True,GREEN,2,🟢反発確認,,,7,True,True,True,True,True,True,True,True,True,False,2026-11-25,24645.0,2026-12-17,23065.0,2026-12-18,23285.0,23185.0,5.84,5.52,0.95,23685.0,22003.6,21660.8,True,True,
 6471.T,日精工,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | 押し目安値+5%外,4,False,False,False,True,True,False,True,True,False,True,2026-10-07,1137.5,2026-11-25,877.3,2026-12-18,1023.0,1018.0,11.19,10.07,16.61,963.34,1023.89,1041.12,False,False,
 6471.T,日精工,30,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-18,1045.0,,,,,,,,,,,,,,
-6472.T,NTN,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | 押し目安値+5%外,4,False,False,False,True,True,False,True,True,False,True,2026-10-07,397.0,2026-11-25,303.4,2026-12-18,350.2,346.4,13.36,11.79,15.43,331.38,357.43,362.46,False,False,
-6472.T,NTN,30,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | Return<3% | 押し目安値+5%外,3,False,False,False,True,False,False,True,True,False,True,2026-11-12,358.8,2026-11-25,303.4,2026-12-18,350.2,346.4,2.46,2.4,15.43,331.38,357.43,362.46,False,False,
+6472.T,NTN,60,False,,0,,データ不足,,0,False,False,False,False,False,False,False,False,False,True,,,,,,,,,,,,,,,,0.0
+6472.T,NTN,30,False,,0,,データ不足,,0,False,False,False,False,False,False,False,False,False,True,,,,,,,,,,,,,,,,0.0
 6473.T,ジェイテクト,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | 押し目安値+5%外,3,False,False,False,True,True,False,True,False,False,True,2026-10-07,2230.5,2026-11-06,1842.0,2026-12-18,2080.0,2082.5,7.24,6.75,12.92,2015.12,2062.67,2063.8,False,False,
 6473.T,ジェイテクト,30,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | Return<3% | 前日終値超えなし,3,False,False,False,True,False,True,True,False,True,True,2026-12-14,2142.0,2026-12-17,2069.0,2026-12-18,2080.0,2082.5,2.98,2.89,0.53,2015.12,2062.67,2063.8,True,True,
 7004.T,,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | Drop>15% | 押し目安値+5%外,3,False,False,False,False,True,False,True,True,False,True,2026-09-28,1197.0,2026-11-06,828.0,2026-12-18,999.0,992.0,19.82,16.54,20.65,969.08,1059.79,1089.37,False,False,
@@ -440,7 +440,7 @@
 9301.T,三菱倉庫,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | Drop>15% | 押し目安値+5%外,3,True,False,False,False,True,False,True,True,False,False,2026-09-28,1589.5,2026-11-06,1166.0,2026-12-18,1307.5,1294.5,21.57,17.74,12.14,1285.36,1405.33,1433.08,False,False,
 9301.T,三菱倉庫,30,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き,5,True,False,False,True,True,True,True,True,False,False,2026-12-04,1347.5,2026-12-11,1275.0,2026-12-18,1307.5,1294.5,3.06,2.97,2.55,1285.36,1405.33,1433.08,False,True,
 9501.T,東電HD,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | 押し目安値+5%外,3,False,False,False,True,True,False,True,False,False,True,2026-09-18,564.9,2026-11-06,401.0,2026-12-18,482.9,486.4,16.98,14.52,20.42,434.62,486.51,497.9,False,False,
-9501.T,東電HD,30,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-18,497.8,,,,,,,,,,,,,,
+9501.T,東電HD,30,False,,0,,ピーク後データなし,,0,False,False,False,False,False,False,False,False,False,True,2026-12-18,497.7,,,,,,,,,,,,,,
 9502.T,中部電,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | 押し目安値+5%外,4,False,False,False,True,True,False,True,True,False,True,2026-09-18,2993.0,2026-11-06,2293.5,2026-12-18,2560.5,2540.0,16.89,14.45,11.64,2497.82,2645.99,2693.57,False,False,
 9502.T,中部電,30,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | SMA75下向き | Return<3% | 押し目安値+5%外,3,False,False,False,True,False,False,True,True,False,True,2026-11-16,2605.5,2026-11-25,2360.0,2026-12-18,2560.5,2540.0,1.76,1.73,8.5,2497.82,2645.99,2693.57,False,False,
 9503.T,関西電,60,False,,0,,SMA25<=SMA75,SMA25<=SMA75 | 押し目安値+5%外,4,True,False,True,True,True,False,True,False,False,False,2026-09-18,2998.0,2026-11-20,2510.0,2026-12-18,2718.5,2720.0,10.28,9.32,8.31,2671.08,2732.73,2708.51,False,False,
